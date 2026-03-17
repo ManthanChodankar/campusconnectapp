@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0D0D">
+
+    <!-- TOP BAR -->
+    <LinearLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/txtTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Campus Connect"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/btnMenu"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@android:drawable/ic_menu_sort_by_size"
+            app:tint="#FFFFFF" />
+    </LinearLayout>
+    <!-- PROFILE BOX -->
+    <LinearLayout
+        android:id="@+id/profileBox"
+        android:layout_width="80dp"
+        android:layout_height="120dp"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="12dp"
+        android:background="@drawable/card_bg"
+        android:gravity="center">
+
+        <TextView
+            android:text="Profile"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"/>
+    </LinearLayout>
+
+    <!-- GRID -->
+    <GridLayout
+        android:id="@+id/gridMenu"
+        android:layout_below="@id/topBar"
+        android:layout_above="@id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:columnCount="2"
+        android:padding="16dp">
+
+        <!-- CARD 1 -->
+        <LinearLayout
+            android:id="@+id/cardSkill"
+            style="@style/DashboardCard">
+            <TextView style="@style/CardText" android:text="Skill Exchange"/>
+        </LinearLayout>
+
+        <!-- CARD 2 -->
+        <LinearLayout
+            android:id="@+id/cardMarketplace"
+            style="@style/DashboardCard">
+            <TextView style="@style/CardText" android:text="Marketplace"/>
+        </LinearLayout>
+
+        <!-- CARD 3 -->
+        <LinearLayout
+            android:id="@+id/cardInternship"
+            style="@style/DashboardCard">
+            <TextView style="@style/CardText" android:text="Internships"/>
+        </LinearLayout>
+
+        <!-- CARD 4 -->
+        <LinearLayout
+            android:id="@+id/cardEvents"
+            style="@style/DashboardCard">
+            <TextView style="@style/CardText" android:text="Events"/>
+        </LinearLayout>
+
+        <!-- CARD 5 -->
+        <LinearLayout
+            android:id="@+id/cardHelp"
+            style="@style/DashboardCard">
+            <TextView style="@style/CardText" android:text="Help Desk"/>
+        </LinearLayout>
+
+        <!-- CARD 6 -->
+        <LinearLayout
+            android:id="@+id/cardFeedback"
+            style="@style/DashboardCard">
+            <TextView style="@style/CardText" android:text="Feedback"/>
+        </LinearLayout>
+
+    </GridLayout>
+
+    <!-- BOTTOM NAV -->
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_alignParentBottom="true"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:background="#121212"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:weightSum="3">
+
+        <Button
+            android:id="@+id/btnChat"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:text="Chat"
+            android:background="@drawable/nav_btn_bg"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnFeed"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:text="Feed"
+            android:background="@drawable/nav_btn_bg"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnClubs"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:text="Clubs"
+            android:background="@drawable/nav_btn_bg"
+            android:textColor="#FFFFFF"/>
+    </LinearLayout>
+
+</RelativeLayout>
